@@ -1,4 +1,3 @@
-import React from 'react'
 import '../../styles/Roadmap.css'
 
 import TimeLine from './TimeLine'
